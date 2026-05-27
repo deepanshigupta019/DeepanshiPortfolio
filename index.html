@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepanshi Gupta | UI/UX Portfolio</title>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="glow-overlay">
+        <div class="glow-1"></div>
+        <div class="glow-2"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav id="main-nav">
+        <div class="logo" onclick="closeCaseStudy()">DEEPANSHI GUPTA</div>
+        <div class="nav-links">
+            <a href="#about" class="active">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Work</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+
+    <!-- MAIN PORTFOLIO -->
+    <main id="main-portfolio">
+        
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2 class="reveal" style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">About</h2>
+            <div class="bento-grid">
+                <div class="card bio-card reveal">
+                    <div class="avatar">
+                        <!-- Add your picture here -->
+                        <img src="assets/profile.png" alt="Deepanshi Gupta" onerror="this.style.display='none'">
+                    </div>
+                    <div class="status-badge">
+                        <div class="status-dot"></div>
+                        Available for new projects
+                    </div>
+                    <h3>Deepanshi Gupta</h3>
+                    <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 1.1rem;">Hi, I’m Deepanshi Gupta, a UI/UX designer passionate about creating clean, modern, and user-friendly digital experiences. I enjoy designing interfaces that combine visual aesthetics with usability to make products simple and engaging for users. My focus is on building responsive web and mobile designs with strong visual hierarchy, smooth user flow, and minimal design principles. I’m continuously exploring new design trends and improving my skills to create meaningful and impactful user experiences.
+</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h2 class="reveal" style="text-align: center; font-size: 2.5rem;">Skills</h2>
+            <div class="skills-cloud reveal">
+                <span class="skill-pill">Figma</span>
+                <span class="skill-pill">Webflow</span>
+                <span class="skill-pill">Interaction</span>
+                <span class="skill-pill">Typography</span>
+                <span class="skill-pill">Auto-Layout</span>
+                <span class="skill-pill">UX Research</span>
+                <span class="skill-pill">Prototyping</span>
+            </div>
+        </section>
+
+        <!-- WORK SECTION -->
+        <section id="projects">
+            <h2 class="reveal" style="font-size: 2.5rem; margin-bottom: 3rem;">Case Studies</h2>
+            <div class="projects-list">
+                
+                <!-- Project 1 -->
+                <div class="project-card reveal" data-project="auth">
+                    <div class="project-visual">
+                        <img src="assets/login-main-auth.png" class="project-img" alt="Auth UI">
+                    </div>
+                    <div class="project-meta">
+                        <small style="color: #7D83FF; font-weight: bold; text-transform: uppercase;">UI/UX • Authentication</small>
+                        <h3 style="font-size: 2rem; margin: 0.5rem 0;">Login / Sign Up Page</h3>
+                        <p style="color: var(--text-secondary);">A clean, modern lavender-themed authentication experience focused on accessibility and soft aesthetics.</p>
+                        <button class="btn-case" onclick="openCaseStudy('auth')">View Case Study →</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal" data-project="donut">
+                    <div class="project-visual">
+                        <img src="assets/strawberry-donut.png" class="project-img" alt="Donut Page">
+                    </div>
+                    <div class="project-meta">
+                        <small style="color: #FF4F74; font-weight: bold; text-transform: uppercase;">Web Design • E-Commerce</small>
+                        <h3 style="font-size: 2rem; margin: 0.5rem 0;">Donut Ordering Page</h3>
+                        <p style="color: var(--text-secondary);">A visually indulgent and playful landing page designed for product differentiation through flavor-based color themes.</p>
+                        <button class="btn-case" onclick="openCaseStudy('donut')">View Case Study →</button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal" data-project="shopper">
+                    <div class="project-visual">
+                        <img src="assets/clothing-site-design.png" class="project-img" alt="Shopper Ecommerce">
+                    </div>
+                    <div class="project-meta">
+                        <small style="color: #F5F233; font-weight: bold; text-transform: uppercase;">UI/UX • Fashion</small>
+                        <h3 style="font-size: 2rem; margin: 0.5rem 0;">Shopper Ecommerce</h3>
+                        <p style="color: var(--text-secondary);">A premium clothing ecommerce experience focused on bold fashion visuals and luxury dark mode aesthetics.</p>
+                        <button class="btn-case" onclick="openCaseStudy('shopper')">View Case Study →</button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal" data-project="comicverse">
+                    <div class="project-visual">
+                        <img src="assets/comics.png" class="project-img" alt="Comic App">
+                    </div>
+                    <div class="project-meta">
+                        <small style="color: #7D83FF; font-weight: bold; text-transform: uppercase;">Mobile Web • Entertainment</small>
+                        <h3 style="font-size: 2rem; margin: 0.5rem 0;">ComicVerse Web App</h3>
+                        <p style="color: var(--text-secondary);">A modern reading platform featuring source extensions and personalized library management with a soft aesthetic.</p>
+                        <button class="btn-case" onclick="openCaseStudy('comicverse')">View Case Study →</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2 class="reveal" style="font-size: 2.5rem;">Let's Connect</h2>
+            <div class="bento-grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="card reveal">
+                    <h3>Start a Conversation</h3>
+                    <p style="color: var(--text-secondary); margin: 1rem 0;">Ready to elevate your digital product? I'm currently accepting new projects and consulting opportunities.</p>
+                    <a href="mailto:deepanshigupta0612@gamil.com" style="color: var(--accent-blue); text-decoration: none; font-weight: bold;">deepasnhigupta0612@gamil.com</a>
+                </div>
+                <div class="card reveal" style="padding: 0; display: flex; align-items: center; justify-content: center;">
+                    <a href="https://www.linkedin.com/in/deepanshi-gupta-7a5173288?" target="_blank" class="social-row" style="display: flex; justify-content: space-between; padding: 2.5rem; text-decoration: none; color: #fff; width: 100%; font-size: 1.2rem;">
+                        <span style="font-weight: 700;">Connect on LinkedIn</span> 
+                        <span style="color: var(--accent-blue);">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CASE STUDY VIEW -->
+    <div id="case-study-view">
+        <button class="back-btn" onclick="closeCaseStudy()">← Back to Work</button>
+        <div id="cs-dynamic-content"></div>
+    </div>
+
+    <!-- JS Link -->
+    <script src="script.js"></script>
+</body>
+</html>
